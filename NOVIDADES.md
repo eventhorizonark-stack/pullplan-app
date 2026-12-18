@@ -1,5 +1,12 @@
 # Novidades do PullPlan
 
+## 0.3.8
+
+- O mapa reúne quatro ou mais reservas do mesmo dia. Toque no número para escolher o personagem e seguir o trajeto. Em **Ampliar → Lista**, os banners continuam por ordem de encerramento.
+- Os retratos dos cartões agora ficam acima de “Reserva completa”.
+- Saldo negativo, pity inválido e nome em branco mostram o que corrigir no próprio campo.
+- O custo máximo do dossiê desconta o progresso já feito e mostra quanto custariam os pulls restantes antes de usar o saldo.
+
 ## 0.3.7
 
 - **Sugestões e críticas** no fim do Painel e nas Configurações. Os campos mudam para sugestões, críticas e erros.

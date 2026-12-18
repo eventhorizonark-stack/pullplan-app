@@ -14,6 +14,12 @@ Os números abaixo descrevem os modelos de planejamento do aplicativo. Preços e
 
 Sem nenhuma cópia, E1 em HSR exige a personagem base e uma cópia. Sem pity ou garantia, reserve até 360 pulls, equivalentes a 57.600 jades sem passes. Se já tiver E0, selecione esse nível em **Atual**.
 
+Com 80 de pity e o próximo destaque garantido em HSR, uma cópia custa até 10 pulls ou 1.600 jades. É o custo antes de usar o saldo. Se já tiver dois passes e 319 jades, ainda faltam 961 jades.
+
+## Como ler a rota
+
+Se quatro ou mais reservas começarem no mesmo dia, toque no número no mapa ou em **Ver metas**. Escolha o personagem para destacar a linha e comparar a estreia com o fim do banner. Em **Ampliar → Lista**, todos os jogos aparecem por data de encerramento.
+
 ## O que entra na conta
 
 - **Saldo de hoje** inclui o que você já juntou. Os passes utilizáveis são descontados antes da moeda. Uma fração de pull continua valendo para o déficit em moeda.
