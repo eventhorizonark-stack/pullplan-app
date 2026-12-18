@@ -2,8 +2,16 @@ name: Publicar downloads do PullPlan
 on:
   push:
     tags: ['v*.*.*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag já criada para os downloads (por exemplo, v0.3.8)
+        required: true
+        type: string
 permissions:
   contents: read
+env:
+  RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
 jobs:
   publicar:
     runs-on: ubuntu-latest
@@ -13,13 +21,14 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+          ref: refs/tags/${{ env.RELEASE_TAG }}
       - name: Conferir a versão e os três arquivos de distribuição
         working-directory: downloads
         run: |
           set -euo pipefail
           version=$(cat VERSAO)
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          test "$GITHUB_REF_NAME" = "v$version"
+          test "$RELEASE_TAG" = "v$version"
           grep -Fq "pullplan-version\" content=\"$version\"" PullPlan.html
           sha256sum PullPlan-PC.zip PullPlan-Windows.exe PullPlan.html | cmp - SHA256SUMS
           unzip -t PullPlan-PC.zip
@@ -29,6 +38,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" PullPlan-PC.zip PullPlan-Windows.exe PullPlan.html \
+          gh release create "$RELEASE_TAG" PullPlan-PC.zip PullPlan-Windows.exe PullPlan.html \
             --repo "$GITHUB_REPOSITORY" --verify-tag \
-            --title "PullPlan $GITHUB_REF_NAME" --notes-file NOTAS.md
+            --title "PullPlan $RELEASE_TAG" --notes-file NOTAS.md
