@@ -1,0 +1,73 @@
+name: Publicar o site do PullPlan
+
+on:
+  workflow_run:
+    workflows: ["Publicar downloads do PullPlan"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag já publicada nos downloads (por exemplo, v0.3.8)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Escolher a versão a publicar
+        id: versao
+        env:
+          EVENTO: ${{ github.event_name }}
+          TAG: ${{ inputs.tag }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENTO" = "workflow_dispatch" ]; then
+            [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            echo "ref=refs/tags/$TAG" >> "$GITHUB_OUTPUT"
+          else
+            [[ "$SHA" =~ ^[0-9a-f]{40}$ ]]
+            echo "ref=$SHA" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+          ref: ${{ steps.versao.outputs.ref }}
+      - name: Conferir a versão e o HTML verificado
+        working-directory: downloads
+        run: |
+          set -euo pipefail
+          version=$(cat VERSAO)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          grep -Fq "pullplan-version\" content=\"$version\"" PullPlan.html
+          sha256sum -c SHA256SUMS
+      - name: Montar o site só com o PullPlan.html como página inicial
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp downloads/PullPlan.html _site/index.html
+      - name: Configurar o Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Enviar o site para o Pages
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+      - name: Publicar no Pages
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
