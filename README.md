@@ -2,7 +2,7 @@
 
 Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rail**, **Arknights: Endfield** e **Silver Palace**. O painel mostra quanto falta hoje e se a sua renda cobre a meta até o fim do banner.
 
-**[Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/)** — grátis, sem instalar e sem login. Funciona no celular e no computador; o perfil fica salvo no navegador em que você usa.
+**[Abrir o PullPlan no navegador]([https://eventhorizonark-stack.github.io/pullplan-app/](https://eventhorizonark-stack.github.io/pullplan-app/downloads/PullPlan.html?utm_source#home))** — grátis, sem instalar e sem login. Funciona no celular e no computador; o perfil fica salvo no navegador em que você usa.
 
 Também dá para baixar: **[Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Novidades](NOVIDADES.md) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases) · [Enviar sugestão ou crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
