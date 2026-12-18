@@ -20,7 +20,7 @@ Ao autorizar uma consulta, o executável solicita a versão pública no GitHub e
 
 ## Rede e compartilhamento
 
-Na versão hospedada, o navegador solicita os arquivos à hospedagem e pode buscar atualizações. O provedor pode registrar dados técnicos da conexão, como endereço IP e data do acesso. Ao abrir as fontes dos jogos, você acessa serviços externos. O pacote portátil incorpora os recursos da interface no próprio HTML.
+No site, o navegador solicita os arquivos ao GitHub Pages. O GitHub registra e armazena o endereço IP dos visitantes para fins de segurança, mesmo sem login ([política de privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). O planejamento continua no banco local do navegador e não é enviado ao GitHub. Ao abrir as fontes dos jogos, você acessa serviços externos. O pacote portátil incorpora os recursos da interface no próprio HTML.
 
 Para mostrar o app a outra pessoa, envie o ZIP portátil, sem seu backup. O JSON pode conter nomes, notas, saldos e os originais das fotos ou GIFs, inclusive partes fora do recorte. O backup não tem senha. A opção **Exportar sem imagens** ainda inclui o restante do perfil. A agenda contém os dados dos banners selecionados e segue as regras do calendário em que você a importar.
 
@@ -31,5 +31,7 @@ A digitação e a prévia são locais. O rascunho fica em memória e não entra 
 ## Transferir ou apagar
 
 Para mudar de aparelho, exporte um backup completo. Abra **Configurações → Importar backup JSON** no destino, confira o conteúdo e confirme somente se quiser substituir o perfil. Verifique suas metas e imagens antes de apagar qualquer arquivo.
+
+O perfil fica preso ao endereço e ao navegador: abrir o app por outro endereço (do arquivo baixado para o site, por exemplo), trocar de navegador ou de aparelho começa um perfil vazio. Para levar o planejamento, exporte um backup completo em um e importe no outro. No Safari do iPhone, os dados de um site podem ser apagados depois de dias sem visita, a menos que o app esteja na tela inicial: mantenha o backup JSON.
 
 Para apagar o perfil local, feche as abas do PullPlan e use a opção de remover os dados desse endereço no navegador. Isso pode apagar também a cópia de recuperação, a disponibilidade offline e dados de outros aplicativos que compartilhem o endereço. Em arquivos locais, os controles variam entre navegadores. Remover o atalho da tela inicial pode deixar dados no navegador. Apague à parte as cópias em Downloads e os eventos que você importou em calendários.

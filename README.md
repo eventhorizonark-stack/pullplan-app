@@ -2,14 +2,9 @@
 
 Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rail**, **Arknights: Endfield** e **Silver Palace**. O painel mostra quanto falta hoje e se a sua renda cobre a meta até o fim do banner.
 
-> [!WARNING]
-> **Antes de cada atualização, faça um novo backup do seu planejamento.** Isso vale para o HTML, o ZIP e o atualizador do Windows.
->
-> Na versão que você usa hoje, abra **Configurações e backup → Exportar backup JSON**. Confira se o arquivo `.json` foi baixado e guarde-o em uma pasta separada. Só então feche as abas do PullPlan e atualize.
->
-> O HTML portátil precisa ser atualizado manualmente. Substitua o `PullPlan.html` na mesma pasta, mantenha o nome do arquivo e reabra no mesmo navegador e perfil.
+**[Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/)** — grátis, sem instalar e sem login. Funciona no celular e no computador; o perfil fica salvo no navegador em que você usa.
 
-**[Baixar para Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [Baixar ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Novidades](NOVIDADES.md) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases) · [Enviar sugestão ou crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
+Também dá para baixar: **[Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Novidades](NOVIDADES.md) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases) · [Enviar sugestão ou crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
 > [!IMPORTANT]
 > Desenvolvi o PullPlan com ajuda de inteligência artificial. Ainda pode haver erros nos cálculos, nas regras dos jogos e na interface. Confira o banner no jogo antes de gastar seus recursos. Se algo parecer errado, [conte o que aconteceu](https://github.com/eventhorizonark-stack/pullplan-app/issues/new?template=erro.yml).
@@ -18,11 +13,20 @@ Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rai
 
 | Se você quer… | Escolha |
 | --- | --- |
+| Usar no navegador, sem instalar nada | **[Abrir o PullPlan](https://eventhorizonark-stack.github.io/pullplan-app/)** no celular ou no computador. O perfil fica salvo no navegador usado; em outro aparelho, importe o seu backup JSON. |
+| Levar o planejamento do HTML baixado para o site | Exporte o backup JSON no arquivo antigo e importe no site em **Configurações → Importar backup JSON**. O site não importa o arquivo antigo sozinho. |
 | Abrir no Windows e consultar novas versões | **PullPlan-Windows.exe** para Windows x64. Na primeira vez, escolha **Não** se ainda não tem o app. |
-| Usar sem instalar nada | Extraia **PullPlan-PC.zip** e abra **PullPlan.html** com dois cliques. |
+| Usar sem instalar nada no computador | Extraia **PullPlan-PC.zip** e abra **PullPlan.html** com dois cliques. |
 | Atualizar um perfil que já usa | Exporte o backup, feche as abas do app, abra o executável e escolha **Sim**. Selecione o **PullPlan.html** original e confirme. |
 
-Os downloads são gratuitos e dispensam login. O executável ainda não tem assinatura digital. Se o Windows bloquear, mantenha as proteções ativas e use o ZIP portátil. Se usou **Code → Download ZIP**, extraia o arquivo e abra a pasta [downloads](downloads). Você pode abrir o **PullPlan.html** com dois cliques. Para enviar o app a outra pessoa, compartilhe só o link deste repositório ou o **PullPlan-PC.zip**.
+> [!WARNING]
+> **Antes de atualizar um arquivo baixado, faça um novo backup do seu planejamento.** Vale para o HTML, o ZIP e o atualizador do Windows. No site, faça um backup de vez em quando: o perfil fica só no navegador do aparelho.
+>
+> Abra **Configurações e backup → Exportar backup JSON**. Confira se o arquivo `.json` foi baixado e guarde-o em uma pasta separada. Só então feche as abas do PullPlan e atualize.
+>
+> O HTML portátil precisa ser atualizado manualmente. Substitua o `PullPlan.html` na mesma pasta, mantenha o nome do arquivo e reabra no mesmo navegador e perfil.
+
+O site e os downloads são gratuitos e dispensam login. O executável ainda não tem assinatura digital. Se o Windows bloquear, mantenha as proteções ativas e use o ZIP portátil. Se usou **Code → Download ZIP**, extraia o arquivo e abra a pasta [downloads](downloads). Você pode abrir o **PullPlan.html** com dois cliques. Para enviar o app a outra pessoa, compartilhe só o link do site ou o **PullPlan-PC.zip**.
 
 1. Entre na **Biblioteca**, abra o jogo, confira as regras e preencha o saldo.
 2. Escolha **Nova meta**. Informe o personagem, as datas, os contadores e as cópias que deseja. A assinatura é opcional.

@@ -1,6 +1,6 @@
 # Guia do PullPlan
 
-[Voltar aos downloads](README.md) · [Fazer uma pergunta ou sugestão](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
+[Voltar aos downloads](README.md) · [Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/) · [Fazer uma pergunta ou sugestão](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
 ## Como funcionam os contadores
 
@@ -34,6 +34,23 @@ Veja a simulação com 12 metas nos três jogos. Os personagens e as datas serve
 
 ## Como atualizar
 
+### Usar pelo site
+
+O site é atualizado junto com cada versão nova: recarregue a página para abrir a versão mais recente. O perfil continua no mesmo navegador e não é sincronizado entre aparelhos.
+
+Faça backups de vez em quando: abra **Configurações e backup → Exportar backup JSON**, confira se o arquivo `.json` foi baixado e guarde-o em uma pasta separada. O perfil fica só no navegador e no aparelho em que você usa, inclusive no site.
+
+### Migrar do HTML baixado para o site
+
+1. No arquivo antigo (HTML, ZIP ou atualizador do Windows), abra **Configurações e backup → Exportar backup JSON** e guarde o arquivo.
+2. Abra o site no mesmo navegador e entre em **Configurações → Importar backup JSON**.
+3. Escolha o arquivo exportado e confira a prévia antes de substituir o perfil.
+4. Verifique metas, saldos e imagens antes de abandonar a cópia antiga.
+
+O site não importa o planejamento do arquivo baixado sozinho: o perfil fica preso ao endereço em que foi criado.
+
+### Atualizar a versão baixada
+
 > [!WARNING]
 > **Antes de cada atualização, faça um novo backup do seu planejamento.** Isso vale para o HTML, o ZIP e o atualizador do Windows.
 >
@@ -54,4 +71,4 @@ Primeiro, confira o endereço do HTML, o navegador e o perfil usados antes. Evit
 
 ## Quais são os limites?
 
-O app depende do que você registra. Não há leitura automática da sua conta, datas oficiais sincronizadas ou sincronização entre dispositivos. O funcionamento no celular e os alarmes do calendário dependem do navegador e do aplicativo de agenda. Exporte um evento de teste antes de depender do lembrete.
+O app depende do que você registra. Não há leitura automática da sua conta, datas oficiais sincronizadas ou sincronização entre dispositivos. No site, o perfil fica no navegador do aparelho: abrir em outro dispositivo ou limpar os dados do site começa um perfil vazio. No Safari do iPhone, os dados de um site podem ser apagados depois de dias sem visita; mantenha o backup JSON. O funcionamento no celular e os alarmes do calendário dependem do navegador e do aplicativo de agenda. Exporte um evento de teste antes de depender do lembrete.

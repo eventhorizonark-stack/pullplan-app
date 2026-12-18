@@ -1,5 +1,9 @@
 # Novidades do PullPlan
 
+## Site no navegador
+
+O PullPlan agora tem endereço no navegador: **[Abrir o PullPlan](https://eventhorizonark-stack.github.io/pullplan-app/)**. É a mesma versão do download (0.3.8), publicada pelo GitHub Pages a partir da tag da release. Quem já usa o arquivo baixado leva o planejamento pelo **Exportar backup JSON** no arquivo antigo e **Importar backup JSON** no site — o perfil não é migrado sozinho.
+
 ## 0.3.8
 
 - O mapa reúne quatro ou mais reservas do mesmo dia. Toque no número para escolher o personagem e seguir o trajeto. Em **Ampliar → Lista**, os banners continuam por ordem de encerramento.
