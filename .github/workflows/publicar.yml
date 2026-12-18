@@ -1,0 +1,34 @@
+name: Publicar downloads do PullPlan
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: read
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Conferir a versão e os três arquivos de distribuição
+        working-directory: downloads
+        run: |
+          set -euo pipefail
+          version=$(cat VERSAO)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test "$GITHUB_REF_NAME" = "v$version"
+          grep -Fq "pullplan-version\" content=\"$version\"" PullPlan.html
+          sha256sum PullPlan-PC.zip PullPlan-Windows.exe PullPlan.html | cmp - SHA256SUMS
+          unzip -t PullPlan-PC.zip
+          unzip -p PullPlan-PC.zip PullPlan.html | cmp - PullPlan.html
+      - name: Anexar os arquivos verificados à versão do GitHub
+        working-directory: downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" PullPlan-PC.zip PullPlan-Windows.exe PullPlan.html \
+            --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "PullPlan $GITHUB_REF_NAME" --notes-file NOTAS.md

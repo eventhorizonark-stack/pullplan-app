@@ -15,7 +15,7 @@ Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rai
 | Usar sem instalar nada | Extraia **PullPlan-PC.zip** e abra **PullPlan.html** com dois cliques. |
 | Atualizar um perfil que já usa | Exporte o backup, feche as abas do app, abra o executável e escolha **Sim**. Selecione o **PullPlan.html** original e confirme. |
 
-Os downloads são gratuitos e dispensam login. O executável ainda não tem assinatura digital. Se o Windows bloquear, mantenha as proteções ativas e use o ZIP portátil. **Code → Download ZIP** baixa os arquivos do guia. O aplicativo está nos [anexos da versão](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest).
+Os downloads são gratuitos e dispensam login. O executável ainda não tem assinatura digital. Se o Windows bloquear, mantenha as proteções ativas e use o ZIP portátil. Se usou **Code → Download ZIP**, extraia o arquivo e abra a pasta [downloads](downloads). Você pode abrir o **PullPlan.html** com dois cliques. Para enviar o app a outra pessoa, compartilhe só o link deste repositório ou o **PullPlan-PC.zip**.
 
 1. Entre na **Biblioteca**, abra o jogo, confira as regras e preencha o saldo.
 2. Escolha **Nova meta**. Informe o personagem, as datas, os contadores e as cópias que deseja. A assinatura é opcional.
