@@ -31,7 +31,7 @@ No exemplo acima, a Feixiao tem **48 pulls feitos**. Os 15.970 jades cobrem 99 p
 
 A barra separa os pulls feitos, a parte coberta pelo saldo e o que falta. As moedas de cada jogo ficam separadas. Se duas metas usam o mesmo saldo, o plano reserva os recursos na ordem dos gastos. Mudar a posição dos cartões mantém essa ordem.
 
-[Entenda os contadores de cada jogo](GUIA.md#como-funcionam-os-contadores) · [Atualização e backup](GUIA.md#como-atualizar) · [Privacidade](PRIVACIDADE.md)
+[Veja 12 reservas no mapa](GUIA.md#como-ler-a-rota) · [Entenda os contadores de cada jogo](GUIA.md#como-funcionam-os-contadores) · [Atualização e backup](GUIA.md#como-atualizar) · [Privacidade](PRIVACIDADE.md)
 
 ## O que você mudaria?
 

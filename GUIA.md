@@ -20,6 +20,10 @@ Com 80 de pity e o próximo destaque garantido em HSR, uma cópia custa até 10 
 
 Se quatro ou mais reservas começarem no mesmo dia, toque no número no mapa ou em **Ver metas**. Escolha o personagem para destacar a linha e comparar a estreia com o fim do banner. Em **Ampliar → Lista**, todos os jogos aparecem por data de encerramento.
 
+Veja a simulação com 12 metas nos três jogos. Os personagens e as datas servem de exemplo.
+
+[Ver o mapa no computador](imagens/reservas.png) · [Ver a escolha da meta no celular](imagens/reservas-celular.png)
+
 ## O que entra na conta
 
 - **Saldo de hoje** inclui o que você já juntou. Os passes utilizáveis são descontados antes da moeda. Uma fração de pull continua valendo para o déficit em moeda.
