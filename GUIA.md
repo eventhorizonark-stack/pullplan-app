@@ -34,10 +34,17 @@ Veja a simulação com 12 metas nos três jogos. Os personagens e as datas serve
 
 ## Como atualizar
 
-1. No app atual, abra **Configurações e backup → Exportar backup JSON**. Guarde o arquivo e feche todas as abas do PullPlan.
-2. No Windows x64, abra **PullPlan-Windows.exe**. Para aproveitar um HTML anterior, escolha **Sim** na primeira abertura e selecione **PullPlan.html**. Nas próximas vezes, escolha se deseja consultar o GitHub. Confirme a versão antes da troca.
-3. Se preferir o ZIP, extraia o HTML e substitua o arquivo na mesma pasta. Abrir o HTML diretamente funciona offline e não consulta atualizações.
-4. Reabra no mesmo navegador e perfil. A cópia do programa com extensão `.anterior` guarda somente o aplicativo. É o JSON que permite recuperar o planejamento.
+> [!WARNING]
+> **Antes de cada atualização, faça um novo backup do seu planejamento.** Isso vale para o HTML, o ZIP e o atualizador do Windows.
+>
+> Na versão que você usa hoje, abra **Configurações e backup → Exportar backup JSON**. Confira se o arquivo `.json` foi baixado e guarde-o em uma pasta separada. Só então feche as abas do PullPlan e atualize.
+>
+> O HTML portátil precisa ser atualizado manualmente. Substitua o `PullPlan.html` na mesma pasta, mantenha o nome do arquivo e reabra no mesmo navegador e perfil.
+
+- **Windows x64** — Abra `PullPlan-Windows.exe`. Na primeira abertura, escolha **Sim** e selecione o `PullPlan.html` que já usa. Nas próximas vezes, consulte o GitHub pelo executável e confirme a versão antes da troca.
+- **HTML ou ZIP** — Baixe o novo HTML ou extraia-o do ZIP. Ao substituir o arquivo antigo, evite deixar o novo com um nome como `PullPlan (1).html`.
+
+Ao reabrir, confira seu saldo e suas metas. A cópia com extensão `.anterior` guarda somente o programa. É o JSON que permite recuperar o planejamento.
 
 O atualizador reconhece os pacotes originais da série 0.3. Um HTML modificado pode exigir atualização manual. O executável atualiza o HTML. Se uma versão futura mudar o próprio executável, baixe o novo arquivo pelos downloads oficiais deste projeto.
 

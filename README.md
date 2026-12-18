@@ -2,6 +2,13 @@
 
 Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rail**, **Arknights: Endfield** e **Silver Palace**. O painel mostra quanto falta hoje e se a sua renda cobre a meta até o fim do banner.
 
+> [!WARNING]
+> **Antes de cada atualização, faça um novo backup do seu planejamento.** Isso vale para o HTML, o ZIP e o atualizador do Windows.
+>
+> Na versão que você usa hoje, abra **Configurações e backup → Exportar backup JSON**. Confira se o arquivo `.json` foi baixado e guarde-o em uma pasta separada. Só então feche as abas do PullPlan e atualize.
+>
+> O HTML portátil precisa ser atualizado manualmente. Substitua o `PullPlan.html` na mesma pasta, mantenha o nome do arquivo e reabra no mesmo navegador e perfil.
+
 **[Baixar para Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [Baixar ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Novidades](NOVIDADES.md) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases) · [Enviar sugestão ou crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
 > [!IMPORTANT]
