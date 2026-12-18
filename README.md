@@ -1,23 +1,53 @@
-# PullPlan para PC
+# PullPlan
 
-Organize os pulls e acompanhe os prazos de Honkai: Star Rail, Arknights: Endfield e Silver Palace. O aplicativo abre sem planejamento prévio. Cada pessoa guarda os próprios dados no navegador.
+Planeje quantos pulls guardar para cada personagem ou arma em **Honkai: Star Rail**, **Arknights: Endfield** e **Silver Palace**. O painel mostra quanto falta hoje e se a sua renda cobre a meta até o fim do banner.
 
-**[Baixar para Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [Baixar ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases)
+**[Baixar para Windows x64](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-Windows.exe)** · [Baixar ZIP portátil](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest/download/PullPlan-PC.zip) · [Novidades](NOVIDADES.md) · [Ver versões](https://github.com/eventhorizonark-stack/pullplan-app/releases) · [Enviar sugestão ou crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
-## Atualizar sem apagar o app
+> [!IMPORTANT]
+> Desenvolvi o PullPlan com ajuda de inteligência artificial. Ainda pode haver erros nos cálculos, nas regras dos jogos e na interface. Confira o banner no jogo antes de gastar seus recursos. Se algo parecer errado, [conte o que aconteceu](https://github.com/eventhorizonark-stack/pullplan-app/issues/new?template=erro.yml).
 
-1. Se já usa o PullPlan, abra **Configurações e backup → Exportar backup JSON**. Guarde esse arquivo e feche as abas do aplicativo.
-2. Salve **PullPlan-Windows.exe** e abra com dois cliques. Escolha **Sim** e selecione o **PullPlan.html** que já usa. Se estiver começando do zero, escolha **Não**.
-3. Nas próximas vezes, abra o mesmo executável e escolha se deseja verificar atualizações. Ele consulta o GitHub sem login, confere o arquivo e pede confirmação antes de substituir o HTML. Você pode abrir o HTML diretamente para usar offline.
+## Como começar
 
-O executável é opcional e não tem assinatura digital. Caso haja um bloqueio, mantenha as proteções do computador. Use a versão portátil.
+| Se você quer… | Escolha |
+| --- | --- |
+| Abrir no Windows e consultar novas versões | **PullPlan-Windows.exe** para Windows x64. Na primeira vez, escolha **Não** se ainda não tem o app. |
+| Usar sem instalar nada | Extraia **PullPlan-PC.zip** e abra **PullPlan.html** com dois cliques. |
+| Atualizar um perfil que já usa | Exporte o backup, feche as abas do app, abra o executável e escolha **Sim**. Selecione o **PullPlan.html** original e confirme. |
 
-## Usar o ZIP
+Os downloads são gratuitos e dispensam login. O executável ainda não tem assinatura digital. Se o Windows bloquear, mantenha as proteções ativas e use o ZIP portátil. **Code → Download ZIP** baixa os arquivos do guia. O aplicativo está nos [anexos da versão](https://github.com/eventhorizonark-stack/pullplan-app/releases/latest).
 
-Escolha **Extrair Tudo** e abra **PullPlan.html** no navegador. Ao atualizar, substitua o HTML na pasta original. O botão **Code → Download ZIP** baixa os arquivos deste guia. Os pacotes do aplicativo ficam em **Releases**.
+1. Entre na **Biblioteca**, abra o jogo, confira as regras e preencha o saldo.
+2. Escolha **Nova meta**. Informe o personagem, as datas, os contadores e as cópias que deseja. A assinatura é opcional.
+3. No **Painel**, compare a reserva atual com a previsão para o fim do banner. Em **Personalizar painel**, escolha jogos ou personagens e ordene os cartões.
 
-## Manter seus dados
+![Painel do PullPlan com os saldos de três jogos e uma rota de banners](imagens/painel.png)
 
-Use o mesmo navegador, perfil e pasta. O saldo fica no aparelho. A cópia do HTML anterior guarda apenas o programa. Exporte backups JSON regularmente e antes de qualquer mudança. Compartilhe o link de download e guarde o backup pessoal em local privado.
+*Simulação com saldos e datas fictícios. Um perfil novo começa com os três jogos, sem metas, personagens, imagens ou saldo.*
 
-O PullPlan é um projeto independente. Os cálculos são estimativas de planejamento. Confira as regras e as datas no jogo.
+## Como ler uma previsão
+
+No exemplo acima, a Feixiao tem **48 pulls feitos**. Os 15.970 jades cobrem 99 pulls e os 9 passes elevam a reserva para 108. Com teto de 180, faltam 24 pulls hoje. Como ainda sobram 130 jades, é preciso juntar mais **3.710 jades**. A previsão considera também a renda futura até o encerramento.
+
+A barra separa os pulls feitos, a parte coberta pelo saldo e o que falta. As moedas de cada jogo ficam separadas. Se duas metas usam o mesmo saldo, o plano reserva os recursos na ordem dos gastos. Mudar a posição dos cartões mantém essa ordem.
+
+[Entenda os contadores de cada jogo](GUIA.md#como-funcionam-os-contadores) · [Atualização e backup](GUIA.md#como-atualizar) · [Privacidade](PRIVACIDADE.md)
+
+## O que você mudaria?
+
+- Em qual tela você demorou mais para descobrir o que fazer?
+- Que informação gostaria de ver logo ao abrir o painel?
+- A previsão bateu com a sua conta no jogo? Se divergiu, em qual etapa?
+- O que atrapalhou o uso no celular ou no computador?
+
+Escolha **Sugestões e críticas** no fim do Painel ou nas Configurações. Você também pode usar os formulários abaixo.
+
+[Propor uma melhoria](https://github.com/eventhorizonark-stack/pullplan-app/issues/new?template=sugestao.yml) · [Fazer uma crítica](https://github.com/eventhorizonark-stack/pullplan-app/issues/new?template=critica.yml) · [Relatar um erro](https://github.com/eventhorizonark-stack/pullplan-app/issues/new?template=erro.yml) · [Acompanhar respostas](https://github.com/eventhorizonark-stack/pullplan-app/issues)
+
+Para publicar é preciso uma conta do GitHub. O texto e o nome da conta ficam públicos. Use dados fictícios e guarde seu backup para você. [Veja como enviar um relato útil](CONTRIBUTING.md).
+
+## Sobre o projeto
+
+Projeto independente em português brasileiro, sem vínculo oficial com os jogos ou seus estúdios. Este repositório reúne a distribuição do aplicativo, seus guias e as contribuições da comunidade.
+
+[Licença MIT](LICENSE) · [Licença do Go](GO-LICENSE.txt) · Os avisos das demais dependências acompanham o HTML.

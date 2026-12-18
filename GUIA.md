@@ -1,0 +1,40 @@
+# Guia do PullPlan
+
+[Voltar aos downloads](README.md) · [Fazer uma pergunta ou sugestão](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
+
+## Como funcionam os contadores
+
+Os números abaixo descrevem os modelos de planejamento do aplicativo. Preços e garantias podem mudar entre versões ou tipos de banner. Confira **Biblioteca → jogo → Regras** antes de usar. Silver Palace e Endfield pedem confirmação das regras antes de mostrar a previsão.
+
+| Jogo | Custo de referência | Personagem limitado | Assinatura |
+| --- | --- | --- | --- |
+| Honkai: Star Rail | 160 jades | Até 90 para um cinco estrelas. Sem garantia do destaque, o pior caso é perder o 50/50 aos 90 e gastar outros 90. | Cone com contador próprio e até 80 por cinco estrelas. O saldo é compartilhado. |
+| Arknights: Endfield | 500 Oroberyl | O contador de 80 mede a raridade. A proteção de 120 para o destaque vale uma vez por edição. O modelo considera os marcos de 240 para cópias. | O Arsenal usa pacotes de 10 armas por 1.980 tickets. Os tickets previstos são estimativas. |
+| Silver Palace | 160 Reactor Crystals | O contador de 100 do destaque continua após perder o 50/50. | O Motive usa contador próprio de até 80. Os bilhetes são separados. |
+
+Sem nenhuma cópia, E1 em HSR exige a personagem base e uma cópia. Sem pity ou garantia, reserve até 360 pulls, equivalentes a 57.600 jades sem passes. Se já tiver E0, selecione esse nível em **Atual**.
+
+## O que entra na conta
+
+- **Saldo de hoje** inclui o que você já juntou. Os passes utilizáveis são descontados antes da moeda. Uma fração de pull continua valendo para o déficit em moeda.
+- **Renda por dia** deve representar o que você espera receber regularmente. Registre eventos e recompensas pontuais como entradas futuras para evitar contá-los duas vezes.
+- **Garantia prevista** depende da renda e das regras informadas. Toque no retrato para comparar a estreia com o fim do banner.
+- **Depende do banner anterior** significa que a meta caberia sozinha, mas pode faltar saldo depois de reservar as anteriores. Teste pular uma delas antes de mudar o plano.
+- **Concluir** registra quanto você gastou. Informe apenas gastos ainda não descontados. Se a assinatura continua pendente, conclua apenas o personagem.
+
+## Como atualizar
+
+1. No app atual, abra **Configurações e backup → Exportar backup JSON**. Guarde o arquivo e feche todas as abas do PullPlan.
+2. No Windows x64, abra **PullPlan-Windows.exe**. Para aproveitar um HTML anterior, escolha **Sim** na primeira abertura e selecione **PullPlan.html**. Nas próximas vezes, escolha se deseja consultar o GitHub. Confirme a versão antes da troca.
+3. Se preferir o ZIP, extraia o HTML e substitua o arquivo na mesma pasta. Abrir o HTML diretamente funciona offline e não consulta atualizações.
+4. Reabra no mesmo navegador e perfil. A cópia do programa com extensão `.anterior` guarda somente o aplicativo. É o JSON que permite recuperar o planejamento.
+
+O atualizador reconhece os pacotes originais da série 0.3. Um HTML modificado pode exigir atualização manual. O executável atualiza o HTML. Se uma versão futura mudar o próprio executável, baixe o novo arquivo pelos downloads oficiais deste projeto.
+
+## Se o saldo não aparecer
+
+Primeiro, confira o endereço do HTML, o navegador e o perfil usados antes. Evite janelas anônimas. Se ainda tiver acesso à versão antiga, exporte o JSON ali. No destino, abra **Configurações → Importar backup JSON** e confira a prévia antes de substituir o perfil. Não limpe os dados do navegador durante a recuperação.
+
+## Quais são os limites?
+
+O app depende do que você registra. Não há leitura automática da sua conta, datas oficiais sincronizadas ou sincronização entre dispositivos. O funcionamento no celular e os alarmes do calendário dependem do navegador e do aplicativo de agenda. Exporte um evento de teste antes de depender do lembrete.

@@ -1,0 +1,33 @@
+name: Relatar um erro
+description: Descreva uma falha ou uma diferença no cálculo.
+title: "[Erro] "
+body:
+  - type: markdown
+    attributes:
+      value: "O projeto recebeu ajuda de IA e pode conter erros. O relato ficará público. Use valores fictícios e nunca anexe seu backup, UID, credenciais ou imagens pessoais."
+  - type: input
+    id: versao
+    attributes:
+      label: Qual versão do PullPlan você usou?
+      description: Veja o final de Configurações.
+  - type: input
+    id: plataforma
+    attributes:
+      label: Como você abriu o aplicativo?
+      placeholder: Windows 11, Edge, arquivo PullPlan.html
+  - type: textarea
+    id: observado
+    attributes:
+      label: O que aconteceu?
+      description: Para uma divergência de cálculo, diga o jogo, o tipo de banner e os números de exemplo.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qual resultado você esperava?
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como podemos repetir o problema?
+      description: Liste os passos em ordem. Se uma regra mudou, inclua o anúncio público do jogo, se disponível.

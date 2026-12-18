@@ -1,0 +1,24 @@
+name: Fazer uma crítica
+description: Mostre onde a experiência ficou confusa ou trabalhosa.
+title: "[Crítica] "
+body:
+  - type: markdown
+    attributes:
+      value: "Críticas são bem-vindas. A conversa é pública. Não envie dados da conta, informações pessoais nem o JSON do seu perfil."
+  - type: textarea
+    id: dificuldade
+    attributes:
+      label: O que atrapalhou você?
+      description: Qual era a tarefa e onde você teve dificuldade?
+    validations:
+      required: true
+  - type: textarea
+    id: expectativa
+    attributes:
+      label: Como você esperava que funcionasse?
+      placeholder: Quando toquei no retrato, esperava abrir o dossiê.
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Em qual aparelho ou navegador você percebeu isso?
+      placeholder: Android com Chrome
