@@ -7,10 +7,14 @@
 
 ## O que mudou
 
-- O mapa reúne quatro ou mais reservas do mesmo dia. Toque no número para escolher o personagem e seguir o trajeto. Em **Ampliar → Lista**, os banners continuam por ordem de encerramento.
-- Os retratos dos cartões agora ficam acima de “Reserva completa”.
-- Saldo negativo, pity inválido e nome em branco mostram o que corrigir no próprio campo.
-- O custo máximo do dossiê desconta o progresso já feito e mostra quanto custariam os pulls restantes antes de usar o saldo.
+- Compare os cenários de 50/50 nos cartões de personagem do Star Rail. O cálculo inclui o cone quando ele faz parte da meta. As barras e os seletores ficam alinhados mesmo quando o texto da previsão ocupa duas linhas.
+- Simule os gastos da rota sem alterar o saldo e salve uma imagem do plano em PNG.
+- Ajuste o enquadramento dos retratos no painel, na rota e no dossiê.
+- Corrigimos o travamento ao salvar GIFs e importar backups com imagens em navegadores que recusam imagens em formato binário no IndexedDB. A correção vale também para o desfazer.
+
+Guarde o backup JSON com imagens da versão anterior. Se precisar voltar para a [0.3.8](https://github.com/eventhorizonark-stack/pullplan-app/releases/tag/v0.3.8), use essa cópia. A versão antiga pode recusar backups com os novos ajustes de enquadramento.
+
+[Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/downloads/PullPlan.html#dashboard)
 
 Desenvolvi o PullPlan com ajuda de IA. Ainda pode haver erros nas regras e nos cálculos. Confira os dados no jogo antes de gastar.
 
@@ -27,7 +31,7 @@ Desenvolvi o PullPlan com ajuda de IA. Ainda pode haver erros nas regras e nos c
 SHA-256 de cada anexo
 
 ```text
-557bbd4107ca48c31f84a2bef8ebf5aeac1a396fd233314ab4a7c1af14435bed  PullPlan-PC.zip
-4889adbc0b903463cb1766b549bc14f8d389a2896a17e406c7c5f4ffece89642  PullPlan-Windows.exe
-7cf63f11555890c35c0bc9dedf33c25761757d2b185e7925fa608c4a81f22493  PullPlan.html
+35e1d84d94ffd6e0ff9d4b243ae96ca55a1041bb494384b1d98b06926f5fb961  PullPlan-PC.zip
+9aa888de285b55ae524a258fc9768105791cf0a6e10524cd8141dd29f838a366  PullPlan-Windows.exe
+dbe1bd4156ebc0c8d1279c39da4b16fc685f41fd5e8dd5c0c5d00f887aeb0e56  PullPlan.html
 ```

@@ -1,6 +1,6 @@
 # Guia do PullPlan
 
-[Voltar aos downloads](README.md) · [Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/) · [Fazer uma pergunta ou sugestão](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
+[Voltar aos downloads](README.md) · [Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/downloads/PullPlan.html#dashboard) · [Fazer uma pergunta ou sugestão](https://github.com/eventhorizonark-stack/pullplan-app/issues/new/choose)
 
 ## Como funcionam os contadores
 
@@ -15,6 +15,12 @@ Os números abaixo descrevem os modelos de planejamento do aplicativo. Preços e
 Sem nenhuma cópia, E1 em HSR exige a personagem base e uma cópia. Sem pity ou garantia, reserve até 360 pulls, equivalentes a 57.600 jades sem passes. Se já tiver E0, selecione esse nível em **Atual**.
 
 Com 80 de pity e o próximo destaque garantido em HSR, uma cópia custa até 10 pulls ou 1.600 jades. É o custo antes de usar o saldo. Se já tiver dois passes e 319 jades, ainda faltam 961 jades.
+
+## Cenários de 50/50 no painel
+
+Em **Personalizar painel**, escolha a visualização por personagem. Nas metas de Honkai: Star Rail com cenários de 50/50, use as setas para comparar quantos pulls faltam se você ganhar todas as disputas ou perder uma ou mais vezes. Em **Ver todos os cenários**, compare os resultados lado a lado.
+
+Cada triângulo marca o custo de um cenário na escala da barra. Com duas cópias e sem garantia, ganhar os dois 50/50 custa até 180 de 360 pulls. Se também quiser garantir um cone de até 160 pulls, o mesmo cenário ocupa 340 de 520 pulls. Por isso o primeiro triângulo muda de lugar. A porcentagem de chance acumulada é a probabilidade de perder até aquele número de disputas.
 
 ## Como ler a rota
 

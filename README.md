@@ -13,7 +13,7 @@ Também dá para baixar: **[Windows x64](https://github.com/eventhorizonark-stac
 
 | Se você quer… | Escolha |
 | --- | --- |
-| Usar no navegador, sem instalar nada | **[Abrir o PullPlan](https://eventhorizonark-stack.github.io/pullplan-app/)** no celular ou no computador. O perfil fica salvo no navegador usado; em outro aparelho, importe o seu backup JSON. |
+| Usar no navegador, sem instalar nada | **[Abrir o PullPlan](https://eventhorizonark-stack.github.io/pullplan-app/downloads/PullPlan.html#dashboard)** no celular ou no computador. O perfil fica salvo no navegador usado; em outro aparelho, importe o seu backup JSON. |
 | Levar o planejamento do HTML baixado para o site | Exporte o backup JSON no arquivo antigo e importe no site em **Configurações → Importar backup JSON**. O site não importa o arquivo antigo sozinho. |
 | Abrir no Windows e consultar novas versões | **PullPlan-Windows.exe** para Windows x64. Na primeira vez, escolha **Não** se ainda não tem o app. |
 | Usar sem instalar nada no computador | Extraia **PullPlan-PC.zip** e abra **PullPlan.html** com dois cliques. |

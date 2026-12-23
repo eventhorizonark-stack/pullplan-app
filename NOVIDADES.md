@@ -1,8 +1,15 @@
 # Novidades do PullPlan
 
-## Site no navegador
+## 0.4.1
 
-O PullPlan agora tem endereço no navegador: **[Abrir o PullPlan](https://eventhorizonark-stack.github.io/pullplan-app/)**. É a mesma versão do download (0.3.8), publicada pelo GitHub Pages a partir da tag da release. Quem já usa o arquivo baixado leva o planejamento pelo **Exportar backup JSON** no arquivo antigo e **Importar backup JSON** no site — o perfil não é migrado sozinho.
+[Abrir o PullPlan no navegador](https://eventhorizonark-stack.github.io/pullplan-app/downloads/PullPlan.html#dashboard) · [Baixar a versão 0.4.1](https://github.com/eventhorizonark-stack/pullplan-app/releases/tag/v0.4.1)
+
+- Compare os cenários de 50/50 nos cartões de personagem do Star Rail. O cálculo inclui o cone quando ele faz parte da meta. As barras e os seletores ficam alinhados mesmo quando o texto da previsão ocupa duas linhas.
+- Simule os gastos da rota sem alterar o saldo e salve uma imagem do plano em PNG.
+- Ajuste o enquadramento dos retratos no painel, na rota e no dossiê.
+- Corrigimos o travamento ao salvar GIFs e importar backups com imagens em navegadores que recusam imagens em formato binário no IndexedDB. A correção vale também para o desfazer.
+
+Guarde o backup JSON com imagens da versão anterior. Se precisar voltar para a [0.3.8](https://github.com/eventhorizonark-stack/pullplan-app/releases/tag/v0.3.8), use essa cópia. A versão antiga pode recusar backups com os novos ajustes de enquadramento.
 
 ## 0.3.8
 
